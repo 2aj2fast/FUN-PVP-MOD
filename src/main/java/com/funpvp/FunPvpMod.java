@@ -21,7 +21,6 @@ public class FunPvpMod implements ModInitializer {
 
         ServerTickEvents.END_SERVER_TICK.register(PowerManager::tick);
         ServerLivingEntityEvents.ALLOW_DAMAGE.register(PowerManager::allowDamage);
-        ServerLivingEntityEvents.AFTER_DAMAGE.register(PowerManager::afterDamage);
         ServerLivingEntityEvents.AFTER_DEATH.register(PowerManager::afterDeath);
 
         ServerPlayConnectionEvents.JOIN.register((handler, sender, server) -> PowerManager.sync(handler.player));
